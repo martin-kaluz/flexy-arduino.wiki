@@ -4,7 +4,7 @@ Flexy is an open-source hardware device for process control training and educati
 ![Flexy CAD](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/flexy_img.png)
 
 Flexy is made of laser-cut medium-density fibreboard (MDF). The dimensions of the device are 166mm/60mm/70mm (L/W/H).
-The device contains a small board with fan-control and sensor-conditioning circuitry. The fan requires an external 12V power supply.
+The device contains a small board with fan-control and sensor-conditioning circuitry. The fan requires an external 12V DC power supply.
 
 ## One package contains
 ### For all participants
