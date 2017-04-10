@@ -20,9 +20,4 @@ If equipped with Arduino-compatible board, the device can be programmed via Ardu
 
 or directly download the [ZIP file](https://github.com/martin-kaluz/flexy-arduino/archive/master.zip).
 
-# Can I get one?
-You can make one!
-
-Flexy is, as mentioned before, an open-source hardware. We provide everything that is neccessary to produce the device.
-
-### List of parts and assembly guide will be provided soon.
+We also work on a MATLAB API that will be available soon.
