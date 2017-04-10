@@ -8,7 +8,7 @@ The device contains a small board with fan-control and sensor-conditioning circu
 
 ## One package contains
 ### For all participants
-- Arduino UNO Rev.3 (for all participants)
+- Arduino UNO Rev.3
 - USB cable (MA/MB - 1m)
 ### For additional 50EUR, you can get 
 - fully assembled Flexy
