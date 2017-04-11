@@ -1,10 +1,12 @@
 # What is Flexy?
 Flexy is an open-source hardware device for process control training and education. Flexy represents a simple dynamical system with one actuator (fan) and one sensor (flex resistor). The system allows to measure and control an air flow produced by fan. The air flows around an obstacle that is mounted on a flexible strip. Strip bends as a result of increased hydrodynamic pressure. The corresponding change in electric resistance of flex sensor is measured. Flexy is equipped with a microcontroller unit that allow to continuously control the fan speed and measure the bend of flex resistor. The dimensions of device allow to use standard short format Arduino type boards (Uno, Leonardo, 101, Zero, Yun, ...). Flexy is also equipped with one potentiometer knob as an additional input. User can define the functionality of knob in a program of the microcontroller (control setpoint, fan control, manual parameter change, ...). 
 
-![Flexy CAD](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/flexy_img.png)
+[![Flexy](https://img.youtube.com/vi/bRTeD89M9jU/0.jpg)](https://www.youtube.com/watch?v=bRTeD89M9jU)
 
 Flexy is made of laser-cut medium-density fibreboard (MDF). The dimensions of the device are 166mm/60mm/70mm (L/W/H).
 The device contains a small board with fan-control and sensor-conditioning circuitry. The fan requires an external 12V DC power supply.
+
+![Flexy CAD](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/flexy_img.png)
 
 ## One package contains
 ### For all participants
