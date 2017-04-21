@@ -26,3 +26,10 @@ If equipped with Arduino-compatible board, the device can be programmed via Ardu
 or directly download the [ZIP file](https://github.com/martin-kaluz/flexy-arduino/archive/master.zip).
 
 We also work on a MATLAB API that will be available soon.
+
+## Electrical schematics
+Flexy uses two simple circuits to control the motor of fan and to sense the changes in resistance of a flex resistor.  
+
+![Flexy Circuits](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/flexy_circuits.png)
+
+Motor control circuit uses a single N-channel MOSFET that energizes/de-energizes the motor's coil based on logical volatage state of PWM signal. The fan requires a 12VDC power supply to operate within its specifications. Flex sensor circuit is a simple impedance buffer for signal conditioning. A single operational amplifier LF411CN in a direct negative feedback configuration is used.
