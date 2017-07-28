@@ -55,9 +55,11 @@ Connector (labeling from left-1 to right-6)
 5. AO1 - output of flex sensor (via impedance buffer - op-amp circuit)
 6. AO2 - output of flex sensor (via voltage divider)
 
-*  If external electronic device is connected to Flexy, ground terminals of both devices must be interconnected as well.  
-** Voltage provided on AI is passed through 10/10 kOhm voltage divider. Maximum acceptable voltage is 10V that is scaled down to 5V for Arduino analog input.
-** AI terminal can be optionally used as a source of PWN for fan control. This can be done by putting a jumper over pins 1 and 2 of five-pin header terminal on stripboard. Recommended voltage level of PWM is 7-10V since the signal will be still passed through voltage divider.
+\*  If external electronic device is connected to Flexy, ground terminals of both devices must be interconnected as well.  
+
+\*\* Voltage provided on AI is passed through 10/10 kOhm voltage divider. Maximum acceptable voltage is 10V that is scaled down to 5V for Arduino analog input.
+
+\*\* AI terminal can be optionally used as a source of PWN for fan control. This can be done by putting a jumper over pins 1 and 2 of five-pin header terminal on stripboard. Recommended voltage level of PWM is 7-10V since the signal will be still passed through voltage divider.
 
 ## Open-source materials
 
