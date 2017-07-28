@@ -11,7 +11,7 @@ The device contains a small board with fan-control and sensor-conditioning circu
 
 ![Flexy CAD](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/flexy_cad_real.png)
 
-## One package contains
+## One package contains (TEMPO Summer School participants only)
 ### For all participants
 - Arduino UNO Rev.3
 - USB cable (MA/MB - 1m)
