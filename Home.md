@@ -9,7 +9,7 @@ alt="flexy" width="80%" border="10" /></a>
 Flexy is made of laser-cut medium-density fibreboard (MDF). The dimensions of the device are 166mm/60mm/70mm (L/W/H).
 The device contains a small board with fan-control and sensor-conditioning circuitry. The fan requires an external 12V DC power supply.
 
-![Flexy CAD](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/flexy_img.png)
+![Flexy CAD](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/flexy_cad_real.png)
 
 ## One package contains
 ### For all participants
@@ -33,3 +33,24 @@ Flexy uses two simple circuits to control the motor of a fan and to sense the ch
 ![Flexy Circuits](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/flexy_circuits.png)
 
 The motor control circuit uses a single N-channel MOSFET that energizes/de-energizes the motor's coil based on logical voltage state of PWM signal. The fan requires a 12VDC power supply to operate within its specifications. Flex sensor circuit is a simple impedance buffer for signal conditioning. A single operational amplifier LF411CN in a direct negative feedback configuration is used.
+
+## Connection
+Flexy is contains small stripboard with pin headers to connect power supply, fan, sensor, and Arduino board. Wiring is described in the following image.
+
+![Flexy Wiring](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/stripboard_connections.png)
+
+Individual electronic parts and and their layout on a stripboard is as follows.
+
+![Flexy Wiring](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/stripboard.png)
+
+### Description of signal interface
+
+The external connector can be used to hook up the Flexy to some other electronic device. This can be used either to control Flexy via some external controller (PLC, microcontroller, etc.) or for electrical debugging.
+
+Connector (labeling from left-1 to right-6)
+1. GND - common ground
+2. AI - analog input (hooked to analog input of Arduino - A3 by default)
+3. Pot. out - output of potentiometer
+4. V+ - optional voltage supply for sensory circuit (**use only if Arduino is not used/present in Flexy**)
+5. AO1 - output of flex sensor (via impedance buffer - op-amp circuit)
+6. AO2 - output of flex sensor (via voltage divider)
