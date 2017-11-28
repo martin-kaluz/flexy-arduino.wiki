@@ -19,13 +19,18 @@ The device contains a small board with fan-control and sensor-conditioning circu
 - fully assembled Flexy
 - power adapter (EU plug Type C, in: 110-240VAC, 50/60Hz, out: 12VDC/1500mA)
 
+## Software
+
 If equipped with Arduino-compatible board, the device can be programmed via Arduino IDE. The main library is contained within this repository. To download the files, use either git 
 
 `git clone https://github.com/martin-kaluz/flexy-arduino.git master`
 
 or directly download the [ZIP file](https://github.com/martin-kaluz/flexy-arduino/archive/master.zip).
 
-We also work on a MATLAB API that will be available soon.
+A MATLAB API is also available. To install Flexy support for MATLAB, you can use either [tbxmanager](http://www.tbxmanager.com/) or direct [download](http://www.kirp.chtf.stuba.sk/~kaluz/flexy/Flexy.zip). Please note that MATLAB API is still in the development phase. Command line API (class Flexy.m) works in MATLAB versions R2009a and newer. The Simulink library was created in R2017a and may not work in old versions.  
+
+To install Flexy via tbxmanager, firstly install [tbxmanager](http://www.tbxmanager.com/). Then run following command.
+`tbxmanager install flexy`
 
 ## Electrical schematics
 Flexy uses two simple circuits to control the motor of a fan and to sense the changes in resistance of a flex resistor. 
