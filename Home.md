@@ -32,6 +32,8 @@ A MATLAB API is also available. To install Flexy support for MATLAB, you can use
 To install Flexy via tbxmanager, firstly install [tbxmanager](http://www.tbxmanager.com/). Then run following command.
 `tbxmanager install flexy`
 
+MATLAB API works only if [flexy_matlab.ino](https://github.com/martin-kaluz/flexy-arduino/blob/master/examples/flexy_matlab/flexy_matlab.ino) program is uploaded in Arduino board.
+
 ## Electrical schematics
 Flexy uses two simple circuits to control the motor of a fan and to sense the changes in resistance of a flex resistor. 
 
